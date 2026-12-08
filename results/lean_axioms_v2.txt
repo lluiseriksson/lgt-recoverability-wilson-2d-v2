@@ -1,0 +1,20 @@
+'LgtRecoverabilityWilsonV2.open_ladder_euler_betti_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LgtRecoverabilityWilsonV2.open_ladder_area_perimeter_degenerate' depends on axioms: [propext, Quot.sound]
+'LgtRecoverabilityWilsonV2.open_ladder_boundary_field_count' depends on axioms: [propext, Quot.sound]
+'LgtRecoverabilityWilsonV2.cylinder_euler_betti_topological_qubit' depends on axioms: [propext, Quot.sound]
+'LgtRecoverabilityWilsonV2.torus_euler_betti_two_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LgtRecoverabilityWilsonV2.creutz_ratio_exact_perimeter_cancellation' depends on axioms: [propext, Quot.sound]
+'LgtRecoverabilityWilsonV2.creutz_ratio_zero_in_perimeter_law' depends on axioms: [propext, Quot.sound]
+'LgtRecoverabilityWilsonV2.block_diagonal_center_cmi_decomposition' depends on axioms: [propext, Quot.sound]
+'LgtRecoverabilityWilsonV2.center_duality_sign_flip_antisymmetry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LgtRecoverabilityWilsonV2.disjoint_collar_torus_minimum_Lx_four' depends on axioms: [propext, Quot.sound]
+'LgtRecoverabilityWilsonV2.cylinder_open_x_no_backwrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LgtRecoverabilityWilsonV2.delta_reg_trace_excess_on_nullity' depends on axioms: [propext, Quot.sound]
+'LgtRecoverabilityWilsonV2.strong_coupling_inverse_sigma_vs_sqrt_separation' does not depend on any axioms
+'LgtRecoverabilityWilsonV2.phase_asymmetric_tracking_sign_reversal' depends on axioms: [propext, Quot.sound]
+'LgtRecoverabilityWilsonV2.jrsww_neglogF_cmi_envelope_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LgtRecoverabilityWilsonV2.cert_torus_3x2_gauss_plaquette_commutation' depends on axioms: [propext]
+'LgtRecoverabilityWilsonV2.cert_torus_4x2_gauss_plaquette_and_loops' depends on axioms: [propext]
+'LgtRecoverabilityWilsonV2.cert_ladder_4x1_exact_incidence' depends on axioms: [propext]

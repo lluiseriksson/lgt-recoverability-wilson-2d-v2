@@ -1,0 +1,189 @@
+{
+  "all_pass": true,
+  "ast_audit": {
+    "banned_imports": [],
+    "float_calls": 0,
+    "float_literals": 0,
+    "pass": true,
+    "status": "ZERO_FLOAT_AST_CLEAN"
+  },
+  "master_sha256": "d9edc28307c66b8089f4a18b8b8e30abdb6af76f6451d445cab32e4ef8869fcb",
+  "paper_id": "ARR-2026-4P264G2DC08DTTKP",
+  "suite_A": {
+    "ladder_4x1_g05": {
+      "frob_match": true,
+      "g": "1/2",
+      "pass": true,
+      "sym_ok": true,
+      "traceless": true
+    },
+    "ladder_4x1_g10": {
+      "frob_match": true,
+      "g": "1",
+      "pass": true,
+      "sym_ok": true,
+      "traceless": true
+    },
+    "ladder_4x1_g20": {
+      "frob_match": true,
+      "g": "2",
+      "pass": true,
+      "sym_ok": true,
+      "traceless": true
+    },
+    "torus_3x2_incidence": {
+      "Lx": 3,
+      "Ly": 2,
+      "comm_ok": true,
+      "ident_ok": true,
+      "loop_ok": true,
+      "n_links": 12,
+      "pass": true
+    },
+    "torus_4x2_incidence": {
+      "Lx": 4,
+      "Ly": 2,
+      "comm_ok": true,
+      "ident_ok": true,
+      "loop_ok": true,
+      "n_links": 16,
+      "pass": true
+    }
+  },
+  "suite_B": {
+    "ladder_4x1_gap_g05": {
+      "E0_dec": "-9.993116381096",
+      "g": "1/2",
+      "gap_lower_bound": "4.493116",
+      "gap_lower_gt_4": true,
+      "gap_upper_bound": "5.993116",
+      "pass": true,
+      "syl_E0": [
+        1,
+        0,
+        15
+      ],
+      "syl_E1": [
+        5,
+        0,
+        11
+      ]
+    },
+    "ladder_4x1_gap_g10": {
+      "E0_dec": "-13.496041109507",
+      "g": "1",
+      "gap_lower_bound": "7.496041",
+      "gap_lower_gt_4": true,
+      "gap_upper_bound": "8.496041",
+      "pass": true,
+      "syl_E0": [
+        1,
+        0,
+        15
+      ],
+      "syl_E1": [
+        5,
+        0,
+        11
+      ]
+    },
+    "ladder_4x1_gap_g20": {
+      "E0_dec": "-26.062469454430",
+      "g": "2",
+      "gap_lower_bound": "15.062469",
+      "gap_lower_gt_4": true,
+      "gap_upper_bound": "17.062469",
+      "pass": true,
+      "syl_E0": [
+        1,
+        0,
+        15
+      ],
+      "syl_E1": [
+        5,
+        0,
+        11
+      ]
+    },
+    "tfim_L14_g05_tunneling": {
+      "Delta_tun_dec": "0.000091552738",
+      "Delta_tun_lt_1e4": true,
+      "L": 14,
+      "g": "1/2",
+      "pass": true,
+      "sylvester_inertia": [
+        1,
+        0,
+        13
+      ]
+    }
+  },
+  "suite_C": {
+    "torus_2x2_confined_g2": {
+      "E0_dec": "-16.062864752168",
+      "E_rec_infid_dec": "0.001977762433",
+      "E_rec_neglogF_dec": "0.001979720787",
+      "dk_propagated": true,
+      "g": "2",
+      "lattice": "torus_2x2_dual_sector",
+      "pass": true,
+      "rhoBC_sqrt_verified_4x4": true,
+      "sylvester_inertia": [
+        1,
+        0,
+        7
+      ],
+      "tr_sigma_8x8_dec": "1.000000000000",
+      "tr_sigma_contains_one": true
+    },
+    "torus_2x2_deconfined_g1_3": {
+      "E0_dec": "-12.150855673272",
+      "E_rec_infid_dec": "0.006860985859",
+      "E_rec_neglogF_dec": "0.006884630635",
+      "dk_propagated": true,
+      "g": "1/3",
+      "lattice": "torus_2x2_dual_sector",
+      "pass": true,
+      "rhoBC_sqrt_verified_4x4": true,
+      "sylvester_inertia": [
+        1,
+        0,
+        7
+      ],
+      "tr_sigma_8x8_dec": "1.000000000000",
+      "tr_sigma_contains_one": true
+    }
+  },
+  "suite_D_red_team": {
+    "caught": 24,
+    "details": {
+      "M01_torus3x2_corrupt_plaq_bit0": true,
+      "M02_torus3x2_corrupt_plaq_bit3": true,
+      "M03_torus4x2_corrupt_plaq_bit0": true,
+      "M04_torus4x2_corrupt_plaq_bit7": true,
+      "M05_ladder4x1_frob_mutate_m0_pos": true,
+      "M06_ladder4x1_frob_mutate_m0_neg": true,
+      "M07_ladder_g05_sep_too_low": true,
+      "M08_ladder_g05_sep_too_high": true,
+      "M09_ladder_g10_sep_too_high": true,
+      "M10_ladder_g20_sep_too_low": true,
+      "M11_tfim_L14_sep_too_low": true,
+      "M12_tfim_L14_sep_too_high": true,
+      "M13_tfim_L14_vec_perturb_pos": true,
+      "M14_tfim_L14_vec_perturb_neg": true,
+      "M15_torus2x2_petz_scale_up": true,
+      "M16_torus2x2_petz_scale_down": true,
+      "M17_torus2x2_petz_conf_scale_up": true,
+      "M18_torus2x2_sep_wrong_inertia": true,
+      "M19_sqrt_neg_frac": true,
+      "M20_ln_nonpos_frac": true,
+      "M21_ln_neg_iv": true,
+      "M22_iv_div_zero_straddle": true,
+      "M23_sylvester_indefinite": true,
+      "M24_torus2x2_reduced_order_flip": true
+    },
+    "pass": true,
+    "total": 24
+  },
+  "version": "v2"
+}

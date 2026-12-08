@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.olean
+*.ilean
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+v1_ref/
+probe_*.py
+scripts/run_t25_compute.sh
+scripts/build_paper.sh
